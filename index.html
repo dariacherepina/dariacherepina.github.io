@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Daria — Full-Stack Developer</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="img/plant.png">
+</head>
+<body>
+
+<div class="cur" id="cur"></div>
+<div class="cur-ring" id="curRing"></div>
+
+<nav id="nav">
+  <a href="#" class="logo">Daria <em>Cherepina</em></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">
+      <span class="dot-pulse"></span>
+      Available · Full-Stack Developer
+    </div>
+    <h1 class="hero-name">
+      Turning<br>ideas into<br><em>working code.</em>
+    </h1>
+    <p class="hero-desc">
+      I'm a 22-year-old junior developer who builds across the whole stack —
+      from React frontends to Node &amp; Python backends. I care about clean code,
+      good design, and shipping things that work.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-fill">
+        See my work
+        <svg width="12" height="12" fill="none" viewBox="0 0 12 12">
+          <path d="M2 6h8M8 3l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <a href="#contact" class="btn btn-outline">Say hello</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="portrait-frame">
+      <div class="portrait-box">
+          <img src="img/portfolio.jpg" alt="Me">
+      </div>
+      <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
+      <div class="frame-corner bl"></div><div class="frame-corner br"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-wrap" id="about">
+  <div class="section-header reveal">
+    <span class="section-num">01</span>
+    <h2 class="section-title">About <em>me</em></h2>
+  </div>
+  <div class="about-grid">
+    <div>
+      <p class="about-intro reveal">
+        I'm a curious full-stack developer who loves building <strong>both the parts you see and the parts you don't.</strong>
+      </p>
+      <p class="about-body reveal">
+        Currently deepening my skills in React and modern backend architecture with Node.js and Python.
+        I enjoy the whole process — from a rough idea, to a clean API, to a polished UI that someone
+        actually enjoys using.
+      </p>
+      <div class="skills-section reveal">
+        <p class="skills-label">Tech I work with</p>
+        <div class="skills-list">
+          <span class="skill-tag">HTML &amp; CSS</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">REST APIs</span>
+          <span class="skill-tag">PostgreSQL</span>
+          <span class="skill-tag">Git &amp; GitHub</span>
+          <span class="skill-tag">Figma</span>
+          <span class="skill-tag">Docker (learning)</span>
+        </div>
+      </div>
+    </div>
+    <div class="stats reveal">
+      <div class="stat-row"><span class="stat-label">Age</span><span class="stat-val">22 years old</span></div>
+      <div class="stat-row"><span class="stat-label">Focus</span><span class="stat-val">Full-Stack Development</span></div>
+      <div class="stat-row"><span class="stat-label">Currently learning</span><span class="stat-val">React · Python · Java</span></div>
+      <div class="stat-row"><span class="stat-label">Based in</span><span class="stat-val">Frankfurt am Main, Germany</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-wrap" id="projects">
+  <div class="projects-top reveal">
+    <div class="section-header" style="margin-bottom:0">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Selected <em>projects</em></h2>
+    </div>
+  </div>
+  <div class="projects-list" id="projectsList">
+    <div class="project-row reveal">
+      <span class="p-num">01</span>
+      <div class="p-body">
+        <h3 class="p-title">Recipe Finder App</h3>
+        <p class="p-desc">A full-stack app to search and save recipes using a public food API. Features user authentication with JWT, a Node/Express backend, and a React frontend with responsive design.</p>
+        <div class="p-chips">
+          <span class="p-chip">React</span><span class="p-chip">Node.js</span>
+          <span class="p-chip">Express</span><span class="p-chip">JWT</span><span class="p-chip">REST API</span>
+        </div>
+      </div>
+      <div class="p-actions">
+        <a href="#" class="p-link">Live →</a>
+        <a href="#" class="p-link">GitHub →</a>
+      </div>
+    </div>
+    <div class="project-row reveal">
+      <span class="p-num">02</span>
+      <div class="p-body">
+        <h3 class="p-title">Budget Tracker</h3>
+        <p class="p-desc">A Python + Flask web app to track personal expenses. Data stored in PostgreSQL with visualised charts. Clean, minimal dashboard UI built from scratch.</p>
+        <div class="p-chips">
+          <span class="p-chip">Python</span><span class="p-chip">Flask</span>
+          <span class="p-chip">PostgreSQL</span><span class="p-chip">Chart.js</span>
+        </div>
+      </div>
+      <div class="p-actions">
+        <a href="#" class="p-link">Live →</a>
+        <a href="#" class="p-link">GitHub →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-wrap" id="contact">
+  <div class="section-header reveal">
+    <span class="section-num">03</span>
+    <h2 class="section-title">Let's <em>connect</em></h2>
+  </div>
+  <div class="contact-grid">
+    <div class="reveal">
+      <h3 class="contact-heading">Have an idea or<br><em>opportunity?</em><br>I'd love to hear it.</h3>
+      <p class="contact-text">
+        I'm currently looking for junior roles, internships, and interesting side projects.
+        Don't hesitate to reach out.
+      </p>
+      <div class="socials">
+        <a href="#" class="soc-link"><span class="soc-name">GitHub</span><span class="soc-handle">github.com/dariacherepina</span></a>
+        <a href="#" class="soc-link"><span class="soc-name">LinkedIn</span><span class="soc-handle">linkedin.com/in/daria-cherepina-337613281/</span></a>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="field"><label>Your Name</label><input type="text" placeholder="Jane Smith"/></div>
+      <div class="field"><label>Your Email</label><input type="email" placeholder="jane@email.com"/></div>
+      <div class="field"><label>Message</label><textarea placeholder="Hi, I'd love to talk to you about…"></textarea></div>
+      <a href="mailto:cherepinadara@gmail.com" class="form-submit">Send message →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <a href="#" class="foot-logo">Your <em>Name.</em></a>
+  <small>Full-Stack Developer · 2025</small>
+  <small style="color:var(--line)">Built with HTML, CSS &amp; JS</small>
+  <small>Icons by <a href="https://www.flaticon.com" target="_blank">Flaticon</a></small>
+</footer>
+
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <h3 class="modal-title">New project</h3>
+    <p class="modal-sub">Add a project to your portfolio.</p>
+    <div class="m-field"><label>Title *</label><input id="m-title" type="text" placeholder="My Project"/></div>
+    <div class="m-field"><label>Description *</label><textarea id="m-desc" placeholder="What does it do?"></textarea></div>
+    <div class="m-field"><label>Tech stack (comma-separated)</label><input id="m-tags" type="text" placeholder="React, Python, PostgreSQL"/></div>
+    <div class="m-field"><label>Live URL</label><input id="m-demo" type="url" placeholder="https://…"/></div>
+    <div class="m-field"><label>GitHub URL</label><input id="m-gh" type="url" placeholder="https://github.com/…"/></div>
+    <div class="modal-btns">
+      <button class="m-cancel" onclick="closeModal()">Cancel</button>
+      <button class="m-save" onclick="addProject()">Add to portfolio →</button>
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
